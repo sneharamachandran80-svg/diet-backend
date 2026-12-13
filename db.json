@@ -1,0 +1,155 @@
+{
+  "users": [
+    {
+      "name": "sneha",
+      "email": "snehasidharth2006@gmail.com",
+      "password": "123456",
+      "id": 1
+    },
+    {
+      "name": "sneha",
+      "email": "snehasidharth2006@gmail.com",
+      "password": "123456",
+      "id": 2
+    }
+  ],
+  "diets": [
+    {
+      "userId": 1,
+      "foodName": "rice",
+      "mealType": "Breakfast",
+      "calories": 200,
+      "date": "2026-12-12",
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "foodName": "rice",
+      "mealType": "Breakfast",
+      "calories": 200,
+      "date": "2026-12-13",
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "foodName": "chicken",
+      "mealType": "Dinner",
+      "calories": 345,
+      "date": "2026-12-13",
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "foodName": "biscut",
+      "mealType": "Snacks",
+      "calories": 24,
+      "date": "2026-12-13",
+      "id": 4
+    },
+    {
+      "userId": 1,
+      "foodName": "biscut",
+      "mealType": "Snacks",
+      "calories": 24,
+      "date": "2026-12-13",
+      "id": 5
+    },
+    {
+      "userId": 1,
+      "foodName": "biscut",
+      "mealType": "Snacks",
+      "calories": 24,
+      "date": "2026-12-13",
+      "id": 6
+    }
+  ],
+  "workouts": [
+    {
+      "userId": 1,
+      "workoutTemplateId": 3,
+      "name": "Cardio Blast",
+      "category": "Cardio",
+      "duration": 15,
+      "caloriesBurned": 150,
+      "date": "2026-12-12",
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "workoutTemplateId": 7,
+      "name": "Stretching",
+      "category": "Flexibility",
+      "duration": 12,
+      "caloriesBurned": 60,
+      "date": "2026-12-13",
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "workoutTemplateId": 6,
+      "name": "Leg Workout",
+      "category": "Strength",
+      "duration": 20,
+      "caloriesBurned": 160,
+      "date": "2026-12-13",
+      "id": 4
+    },
+    {
+      "userId": 1,
+      "workoutTemplateId": 2,
+      "name": "Morning Yoga",
+      "category": "Yoga",
+      "duration": 15,
+      "caloriesBurned": 80,
+      "date": "2026-12-13",
+      "id": 5
+    }
+  ],
+  "water": [
+    {
+      "userId": 1,
+      "amount": 250,
+      "date": "2026-12-12",
+      "time": "09:57:42",
+      "id": 10
+    },
+    {
+      "userId": 1,
+      "amount": 250,
+      "date": "2026-12-12",
+      "time": "10:36:52",
+      "id": 11
+    },
+    {
+      "userId": 1,
+      "amount": 250,
+      "date": "2026-12-13",
+      "time": "17:45:43",
+      "id": 12
+    },
+    {
+      "userId": 1,
+      "amount": 250,
+      "date": "2026-12-13",
+      "time": "17:45:48",
+      "id": 13
+    },
+    {
+      "userId": 1,
+      "amount": 250,
+      "date": "2026-12-13",
+      "time": "19:11:04",
+      "id": 14
+    }
+  ],
+  "schedules": [
+    {
+      "userId": 1,
+      "title": "run",
+      "type": "Workout",
+      "date": "2026-12-12",
+      "time": "08:00",
+      "id": 2
+    }
+  ]
+}
